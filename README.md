@@ -28,4 +28,4 @@ Simply run all cells in `netflix_cleaning.ipynb` to explore the cleaning process
 **Using the Python Script:**
 Run `python clean_data.py` from your terminal to output the final shape and a null count check of the cleaned dataset to the console.
 
-
+Project link: https://roadmap.sh/projects/cleaning-netflix-dataset
